@@ -10,6 +10,16 @@
 [![bundle size](https://img.shields.io/bundlephobia/minzip/@wocker/elastic-plugin)](https://bundlephobia.com/package/@wocker/elastic-plugin)
 ![Coverage](https://gist.githubusercontent.com/kearisp/f17f46c6332ea3bb043f27b0bddefa9f/raw/coverage-wocker-elastic-plugin-latest.svg)
 
+> ⚠️ **This plugin is deprecated.** It is replaced by the [db plugin](https://kearisp.github.io/wocker/docs/plugins/db) (provider `elastic`). It still works, but it gets no new features or fixes.
+>
+> The old configs are not migrated: create a new instance in the db plugin and move the data yourself.
+>
+> ```shell
+> ws plugin:install db
+> ws db:create <name> --provider elastic
+> ws plugin:remove elastic
+> ```
+
 ## Installation
 
 **Note:** It is recommended to install Wocker globally to ensure accessibility from any directory in your terminal.

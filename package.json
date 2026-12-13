@@ -1,7 +1,7 @@
 {
     "name": "@wocker/elastic-plugin",
     "type": "commonjs",
-    "version": "0.0.3",
+    "version": "0.0.4",
     "author": "Kris Papercut <krispcut@gmail.com>",
     "description": "Elastic search plugin for wocker",
     "license": "MIT",
